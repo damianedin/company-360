@@ -1,0 +1,26 @@
+{
+  "name": "company-360",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Company 360 module (aggregation, contact verification, outreach lifecycle) extracted from TIDYROW.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:test": "tsc -p tsconfig.test.json",
+    "test": "npm run build:test && node --test dist-test/company360/",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.6",
+    "web-push": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "@types/nodemailer": "^8.0.2",
+    "@types/web-push": "^3.6.4",
+    "typescript": "^5.6.3"
+  }
+}
